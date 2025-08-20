@@ -15,6 +15,7 @@ import 'package:word_match_game_flutter/services/sound_service.dart';
 import 'package:word_match_game_flutter/services/tts_service.dart';
 import 'package:word_match_game_flutter/services/settings_service.dart';
 import 'package:word_match_game_flutter/providers/settings_provider.dart';
+import 'package:excel/excel.dart' as excel_pkg hide TextSpan, Border;
 
 // ------------------- Models -------------------
 
@@ -54,6 +55,7 @@ class GameController with ChangeNotifier {
     Difficulty.normal: 16,
     Difficulty.hard: 32,
   };
+  int _customPairCount = 10; // Default pair count
   Map<String, List<WordPair>> _wordLists = {};
   String _currentListKey = '';
   List<int> _selectedIndices = [];
@@ -86,7 +88,7 @@ class GameController with ChangeNotifier {
   int get seconds => _seconds;
   Difficulty get difficulty => _difficulty;
   GameMode get gameMode => _gameMode;
-  int get selectedPairCount => _pairCounts[_difficulty]!;
+  int get selectedPairCount => _customPairCount;
   int get matchedPairs => _matchedPairs;
   int get mismatchedAttempts => _mismatchedAttempts;
   int get score => _score;
@@ -409,7 +411,7 @@ class GameController with ChangeNotifier {
     try {
       final result = await FilePicker.platform.pickFiles(
         type: FileType.custom,
-        allowedExtensions: ['json'],
+        allowedExtensions: ['json', 'xlsx', 'xls'],
       );
 
       if (result == null || result.files.single.path == null) {
@@ -417,21 +419,64 @@ class GameController with ChangeNotifier {
       }
 
       final file = File(result.files.single.path!);
-      final String fileContent = await file.readAsString();
-      final List<dynamic> jsonList = json.decode(fileContent);
+      final String fileExtension = p.extension(file.path).toLowerCase();
+      
+      List<WordPair> wordPairs = [];
 
-      if (jsonList.isEmpty) {
-        return "Error: The selected JSON file is empty.";
-      }
+      if (fileExtension == '.json') {
+        final String fileContent = await file.readAsString();
+        final List<dynamic> jsonList = json.decode(fileContent);
 
-      List<WordPair> wordPairs;
-      // Format validation
-      if (jsonList.first is List && jsonList.every((item) => item is List && item.length == 2)) {
-        wordPairs = jsonList.map((item) => WordPair(item[0].toString(), item[1].toString())).toList();
-      } else if (jsonList.first is Map && jsonList.every((item) => item is Map && item.containsKey('english') && item.containsKey('chinese'))) {
-        wordPairs = jsonList.map((item) => WordPair(item['english'], item['chinese'])).toList();
+        if (jsonList.isEmpty) {
+          return "Error: The selected JSON file is empty.";
+        }
+
+        // Format validation
+        if (jsonList.first is List && jsonList.every((item) => item is List && item.length == 2)) {
+          wordPairs = jsonList.map((item) => WordPair(item[0].toString(), item[1].toString())).toList();
+        } else if (jsonList.first is Map && jsonList.every((item) => item is Map && item.containsKey('english') && item.containsKey('chinese'))) {
+          wordPairs = jsonList.map((item) => WordPair(item['english'], item['chinese'])).toList();
+        } else {
+          return "Error: Invalid JSON format. Please provide a list of [english, chinese] pairs or a list of {'english': ..., 'chinese': ...} objects.";
+        }
+      } else if (fileExtension == '.xlsx' || fileExtension == '.xls') {
+        final bytes = await file.readAsBytes();
+        final excel = excel_pkg.Excel.decodeBytes(bytes);
+        
+        // Get the first sheet
+        final sheet = excel.tables[excel.tables.keys.first]!;
+        
+        // Skip the header row if it exists
+        int startIndex = 0;
+        if (sheet.rows.length > 0) {
+          final firstRow = sheet.rows[0];
+          // Check if the first row contains headers (non-empty strings)
+          if (firstRow.length >= 2 && 
+              firstRow[0]?.value?.toString()?.isNotEmpty == true && 
+              firstRow[1]?.value?.toString()?.isNotEmpty == true &&
+              !isNumeric(firstRow[0]?.value?.toString() ?? "") &&
+              !isNumeric(firstRow[1]?.value?.toString() ?? "")) {
+            startIndex = 1; // Skip header row
+          }
+        }
+        
+        // Process rows
+        for (int i = startIndex; i < sheet.rows.length; i++) {
+          final row = sheet.rows[i];
+          if (row.length >= 2 && row[0]?.value != null && row[1]?.value != null) {
+            final english = row[0]?.value?.toString() ?? "";
+            final chinese = row[1]?.value?.toString() ?? "";
+            if (english.isNotEmpty && chinese.isNotEmpty) {
+              wordPairs.add(WordPair(english, chinese));
+            }
+          }
+        }
+        
+        if (wordPairs.isEmpty) {
+          return "Error: No valid word pairs found in the Excel file.";
+        }
       } else {
-        return "Error: Invalid JSON format. Please provide a list of [english, chinese] pairs or a list of {'english': ..., 'chinese': ...} objects.";
+        return "Error: Unsupported file format. Please select a JSON or Excel file.";
       }
 
       final String key = p.basenameWithoutExtension(file.path);
@@ -443,6 +488,12 @@ class GameController with ChangeNotifier {
       print("Error importing word list: $e");
       return "An unexpected error occurred while importing the file.";
     }
+  }
+  
+  // Helper method to check if a string is numeric
+  bool isNumeric(String str) {
+    if (str.isEmpty) return false;
+    return double.tryParse(str) != null;
   }
 
   void restartGame() {

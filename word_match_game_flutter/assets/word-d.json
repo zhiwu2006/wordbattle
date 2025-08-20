@@ -1,1086 +1,1002 @@
 [
-  [
-    "tongue",
-    "舌头"
-  ],
-  [
-    "sticky",
-    "粘的"
-  ],
-  [
-    "strong",
-    "强壮的"
-  ],
-  [
-    "long",
-    "长的"
-  ],
-  [
-    "thin",
-    "薄的"
-  ],
-  [
-    "brush",
-    "刷子"
-  ],
-  [
-    "book",
-    "书"
-  ],
-  [
-    "library",
-    "图书馆"
-  ],
-  [
-    "read",
-    "阅读"
-  ],
-  [
-    "story",
-    "故事"
-  ],
-  [
-    "listen",
-    "听"
-  ],
-  [
-    "can",
-    "可以"
-  ],
-  [
-    "visit",
-    "访问"
-  ],
-  [
-    "the",
-    "那个"
-  ],
-  [
-    "at",
-    "在"
-  ],
-  [
-    "breakfast",
-    "早餐"
-  ],
-  [
-    "plan",
-    "计划"
-  ],
-  [
-    "together",
-    "一起"
-  ],
-  [
-    "picnic",
-    "野餐"
-  ],
-  [
-    "catch",
-    "抓住"
-  ],
-  [
-    "(Father's Day)",
-    "（父亲节）"
-  ],
-  [
-    "backyard",
-    "后院"
-  ],
-  [
-    "pajamas",
-    "睡衣"
-  ],
-  [
-    "tent",
-    "帐篷"
-  ],
-  [
-    "(sleeping bag)",
-    "（睡袋）"
-  ],
-  [
-    "flashlight",
-    "手电筒"
-  ],
-  [
-    "camp",
-    "露营"
-  ],
-  [
-    "cave",
-    "洞"
-  ],
-  [
-    "return",
-    "返回"
-  ],
-  [
-    "bat",
-    "蝙蝠"
-  ],
-  [
-    "evening",
-    "晚上"
-  ],
-  [
-    "hunt",
-    "猎取"
-  ],
-  [
-    "it",
-    "它"
-  ],
-  [
-    "hang",
-    "挂"
-  ],
-  [
-    "the",
-    "这个"
-  ],
-  [
-    "are",
-    "是"
-  ],
-  [
-    "doctor",
-    "医生"
-  ],
-  [
-    "dentist",
-    "牙医"
-  ],
-  [
-    "firefighter",
-    "消防员"
-  ],
-  [
-    "vet",
-    "兽医"
-  ],
-  [
-    "(police officer)",
-    "（警察）"
-  ],
-  [
-    "babysitter",
-    "保姆"
-  ],
-  [
-    "round",
-    "圆的"
-  ],
-  [
-    "tall",
-    "高的"
-  ],
-  [
-    "fuzzy",
-    "毛茸茸的"
-  ],
-  [
-    "jumbo",
-    "特大的"
-  ],
-  [
-    "puffy",
-    "蓬松的"
-  ],
-  [
-    "darker",
-    "更暗的"
-  ],
-  [
-    "teacher",
-    "老师"
-  ],
-  [
-    "baker",
-    "面包师"
-  ],
-  [
-    "(construction worker)",
-    "（建筑工人）"
-  ],
-  [
-    "shed",
-    "棚子"
-  ],
-  [
-    "orchard",
-    "果园"
-  ],
-  [
-    "corral",
-    "围栏"
-  ],
-  [
-    "barn",
-    "谷仓"
-  ],
-  [
-    "farmhouse",
-    "农舍"
-  ],
-  [
-    "pen",
-    "圈"
-  ],
-  [
-    "quarter",
-    "四分之一"
-  ],
-  [
-    "nickel",
-    "五分镍币"
-  ],
-  [
-    "dime",
-    "十分硬币"
-  ],
-  [
-    "penny",
-    "一分钱"
-  ],
-  [
-    "dollar",
-    "美元"
-  ],
-  [
-    "(half dollar)",
-    "（半美元）"
-  ],
-  [
-    "food",
-    "食物"
-  ],
-  [
-    "frog",
-    "青蛙"
-  ],
-  [
-    "fly",
-    "飞"
-  ],
-  [
-    "eat",
-    "吃"
-  ],
-  [
-    "hungry",
-    "饿的"
-  ],
-  [
-    "hop",
-    "跳"
-  ],
-  [
-    "car",
-    "汽车"
-  ],
-  [
-    "bus",
-    "公交车"
-  ],
-  [
-    "ferry",
-    "渡船"
-  ],
-  [
-    "subway",
-    "地铁"
-  ],
-  [
-    "walk",
-    "走"
-  ],
-  [
-    "bike",
-    "自行车"
-  ],
-  [
-    "skateboard",
-    "滑板"
-  ],
-  [
-    "taxi",
-    "出租车"
-  ],
-  [
-    "sorry",
-    "对不起"
-  ],
-  [
-    "sneaky",
-    "狡猾的"
-  ],
-  [
-    "take",
-    "拿"
-  ],
-  [
-    "Easter",
-    "复活节"
-  ],
-  [
-    "hunt",
-    "狩猎"
-  ],
-  [
-    "beans",
-    "豆子"
-  ],
-  [
-    "vegetable",
-    "蔬菜"
-  ],
-  [
-    "onion",
-    "洋葱"
-  ],
-  [
-    "peas",
-    "豌豆"
-  ],
-  [
-    "carrot",
-    "胡萝卜"
-  ],
-  [
-    "cucumber",
-    "黄瓜"
-  ],
-  [
-    "relax",
-    "放松"
-  ],
-  [
-    "like",
-    "喜欢"
-  ],
-  [
-    "create",
-    "创造"
-  ],
-  [
-    "some",
-    "一些"
-  ],
-  [
-    "they",
-    "他们"
-  ],
-  [
-    "hobby",
-    "爱好"
-  ],
-  [
-    "enjoy",
-    "享受"
-  ],
-  [
-    "collecting",
-    "收集"
-  ],
-  [
-    "writing",
-    "写作"
-  ],
-  [
-    "rainbow",
-    "彩虹"
-  ],
-  [
-    "count",
-    "计数"
-  ],
-  [
-    "igloo",
-    "冰屋"
-  ],
-  [
-    "marshmallows",
-    "棉花糖"
-  ],
-  [
-    "(paper clip)",
-    "（回形针）"
-  ],
-  [
-    "gumdrops",
-    "糖果"
-  ],
-  [
-    "different",
-    "不同的"
-  ],
-  [
-    "straight",
-    "直的"
-  ],
-  [
-    "curly",
-    "卷的"
-  ],
-  [
-    "swing",
-    "秋千"
-  ],
-  [
-    "spikes",
-    "尖刺"
-  ],
-  [
-    "braids",
-    "辫子"
-  ],
-  [
-    "eraser",
-    "橡皮"
-  ],
-  [
-    "pencil",
-    "铅笔"
-  ],
-  [
-    "fix",
-    "修理"
-  ],
-  [
-    "mistake",
-    "错误"
-  ],
-  [
-    "need",
-    "需要"
-  ],
-  [
-    "tape",
-    "胶带"
-  ],
-  [
-    "couch",
-    "沙发"
-  ],
-  [
-    "jump",
-    "跳跃"
-  ],
-  [
-    "curl",
-    "卷曲"
-  ],
-  [
-    "cross",
-    "交叉"
-  ],
-  [
-    "stroll",
-    "漫步"
-  ],
-  [
-    "warm",
-    "温暖"
-  ],
-  [
-    "lonely",
-    "孤独的"
-  ],
-  [
-    "cold",
-    "冷的"
-  ],
-  [
-    "alone",
-    "独自"
-  ],
-  [
-    "loon",
-    "潜鸟"
-  ],
-  [
-    "swam",
-    "游泳"
-  ],
-  [
-    "spider",
-    "蜘蛛"
-  ],
-  [
-    "treat",
-    "对待"
-  ],
-  [
-    "pumpkin",
-    "南瓜"
-  ],
-  [
-    "Halloween",
-    "万圣节"
-  ],
-  [
-    "ghost",
-    "鬼"
-  ],
-  [
-    "trick",
-    "恶作剧"
-  ],
-  [
-    "shape",
-    "形状"
-  ],
-  [
-    "dry",
-    "干燥"
-  ],
-  [
-    "sand",
-    "沙子"
-  ],
-  [
-    "mix",
-    "混合"
-  ],
-  [
-    "mud",
-    "泥"
-  ],
-  [
-    "scoop",
-    "舀"
-  ],
-  [
-    "park",
-    "公园"
-  ],
-  [
-    "house",
-    "房子"
-  ],
-  [
-    "school",
-    "学校"
-  ],
-  [
-    "neighborhood",
-    "邻里"
-  ],
-  [
-    "street",
-    "街道"
-  ],
-  [
-    "city",
-    "城市"
-  ],
-  [
-    "learn",
-    "学习"
-  ],
-  [
-    "preschool",
-    "学前班"
-  ],
-  [
-    "country",
-    "国家"
-  ],
-  [
-    "pirate",
-    "海盗"
-  ],
-  [
-    "gorilla",
-    "大猩猩"
-  ],
-  [
-    "scared",
-    "害怕的"
-  ],
-  [
-    "vampire",
-    "吸血鬼"
-  ],
-  [
-    "broccoli",
-    "西兰花"
-  ],
-  [
-    "bored",
-    "无聊的"
-  ],
-  [
-    "orange",
-    "橙子"
-  ],
-  [
-    "night",
-    "夜晚"
-  ],
-  [
-    "climb",
-    "攀爬"
-  ],
-  [
-    "bring",
-    "带来"
-  ],
-  [
-    "buddy",
-    "伙伴"
-  ],
-  [
-    "choose",
-    "选择"
-  ],
-  [
-    "pond",
-    "池塘"
-  ],
-  [
-    "playground",
-    "游乐场"
-  ],
-  [
-    "safe",
-    "安全的"
-  ],
-  [
-    "flew",
-    "飞过(过去式)"
-  ],
-  [
-    "cage",
-    "笼子"
-  ],
-  [
-    "path",
-    "小路"
-  ],
-  [
-    "see",
-    "看见"
-  ],
-  [
-    "taste",
-    "味道"
-  ],
-  [
-    "smell",
-    "嗅"
-  ],
-  [
-    "hear",
-    "听见"
-  ],
-  [
-    "touch",
-    "触摸"
-  ],
-  [
-    "senses",
-    "感官"
-  ],
-  [
-    "how",
-    "怎么"
-  ],
-  [
-    "word",
-    "单词"
-  ],
-  [
-    "into",
-    "到"
-  ],
-  [
-    "change",
-    "改变"
-  ],
-  [
-    "what",
-    "什么"
-  ],
-  [
-    "mean",
-    "意思"
-  ],
-  [
-    "sound",
-    "声音"
-  ],
-  [
-    "monkey",
-    "猴子"
-  ],
-  [
-    "bumpy",
-    "颠簸的"
-  ],
-  [
-    "mossy",
-    "长苔藓的"
-  ],
-  [
-    "stone",
-    "石头"
-  ],
-  [
-    "soup",
-    "汤"
-  ],
-  [
-    "feast",
-    "盛宴"
-  ],
-  [
-    "idea",
-    "主意"
-  ],
-  [
-    "and",
-    "和"
-  ],
-  [
-    "brought",
-    "带来(过去式)"
-  ],
-  [
-    "had",
-    "有"
-  ],
-  [
-    "band",
-    "乐队"
-  ],
-  [
-    "swamp",
-    "沼泽"
-  ],
-  [
-    "whole",
-    "整个"
-  ],
-  [
-    "quiet",
-    "安静的"
-  ],
-  [
-    "play",
-    "玩"
-  ],
-  [
-    "music",
-    "音乐"
-  ],
-  [
-    "strange",
-    "奇怪的"
-  ],
-  [
-    "odd",
-    "古怪的"
-  ],
-  [
-    "tadpole",
-    "蝌蚪"
-  ],
-  [
-    "grew",
-    "生长"
-  ],
-  [
-    "fish",
-    "鱼"
-  ],
-  [
-    "duck",
-    "鸭子"
-  ],
-  [
-    "turtle",
-    "乌龟"
-  ],
-  [
-    "cattail",
-    "香蒲"
-  ],
-  [
-    "(lily pad)",
-    "（睡莲叶）"
-  ],
-  [
-    "cold",
-    "寒冷"
-  ],
-  [
-    "ant",
-    "蚂蚁"
-  ],
-  [
-    "bear",
-    "熊"
-  ],
-  [
-    "rabbit",
-    "兔子"
-  ],
-  [
-    "fox",
-    "狐狸"
-  ],
-  [
-    "(blue jay)",
-    "（蓝松鸦）"
-  ],
-  [
-    "owl",
-    "猫头鹰"
-  ],
-  [
-    "mouse",
-    "老鼠"
-  ],
-  [
-    "deer",
-    "鹿"
-  ],
-  [
-    "squirrel",
-    "松鼠"
-  ],
-  [
-    "baseball",
-    "棒球"
-  ],
-  [
-    "player",
-    "球员"
-  ],
-  [
-    "team",
-    "队"
-  ],
-  [
-    "pitcher",
-    "投手"
-  ],
-  [
-    "catcher",
-    "接球手"
-  ],
-  [
-    "batter",
-    "击球手"
-  ],
-  [
-    "pet",
-    "宠物"
-  ],
-  [
-    "toy",
-    "玩具"
-  ],
-  [
-    "shoes",
-    "鞋子"
-  ],
-  [
-    "coat",
-    "外套"
-  ],
-  [
-    "tree",
-    "树"
-  ],
-  [
-    "bird",
-    "鸟"
-  ],
-  [
-    "grass",
-    "草"
-  ],
-  [
-    "hid",
-    "藏"
-  ],
-  [
-    "woods",
-    "树林"
-  ],
-  [
-    "log",
-    "原木"
-  ],
-  [
-    "fall",
-    "秋天"
-  ],
-  [
-    "north",
-    "北"
-  ],
-  [
-    "south",
-    "南"
-  ],
-  [
-    "spring",
-    "春天"
-  ],
-  [
-    "seed",
-    "种子"
-  ],
-  [
-    "egg",
-    "蛋"
-  ],
-  [
-    "plant",
-    "植物"
-  ],
-  [
-    "their",
-    "他们的"
-  ],
-  [
-    "away",
-    "远离"
-  ],
-  [
-    "sprout",
-    "发芽"
-  ],
-  [
-    "my",
-    "我的"
-  ],
-  [
-    "puzzle",
-    "谜题"
-  ],
-  [
-    "old",
-    "老的"
-  ],
-  [
-    "give",
-    "给予"
-  ],
-  [
-    "keep",
-    "保持"
-  ],
-  [
-    "pile",
-    "堆"
-  ],
-  [
-    "form",
-    "形式"
-  ],
-  [
-    "window",
-    "窗户"
-  ],
-  [
-    "piece",
-    "片"
-  ],
-  [
-    "spill",
-    "溢出"
-  ],
-  [
-    "heart",
-    "心"
-  ],
-  [
-    "bump",
-    "碰撞"
-  ],
-  [
-    "dinner",
-    "晚餐"
-  ],
-  [
-    "lunch",
-    "午餐"
-  ],
-  [
-    "snack",
-    "零食"
-  ],
-  [
-    "pizza",
-    "比萨"
-  ],
-  [
-    "ocean",
-    "海洋"
-  ],
-  [
-    "burrow",
-    "洞穴"
-  ],
-  [
-    "soil",
-    "土壤"
-  ],
-  [
-    "sunlight",
-    "阳光"
-  ],
-  [
-    "air",
-    "空气"
-  ],
-  [
-    "water",
-    "水"
-  ],
-  [
-    "rock",
-    "岩石"
-  ],
-  [
-    "dance",
-    "跳舞"
-  ],
-  [
-    "paint",
-    "画"
-  ],
-  [
-    "wash",
-    "洗"
-  ],
-  [
-    "slide",
-    "滑"
-  ],
-  [
-    "farmer",
-    "农民"
-  ],
-  [
-    "grocer",
-    "杂货商"
-  ],
-  [
-    "worker",
-    "工人"
-  ],
-  [
-    "trucker",
-    "货车司机"
-  ],
-  [
-    "miller",
-    "磨坊主"
-  ]
+  ["a", "一个"],
+  ["about", "关于"],
+  ["all", "所有"],
+  ["am", "是"],
+  ["an", "一个"],
+  ["and", "和"],
+  ["are", "是"],
+  ["as", "作为"],
+  ["at", "在"],
+  ["be", "是"],
+  ["been", "已经"],
+  ["but", "但是"],
+  ["by", "通过"],
+  ["called", "被称为"],
+  ["can", "能"],
+  ["come", "来"],
+  ["could", "可以"],
+  ["day", "天"],
+  ["did", "做了"],
+  ["do", "做"],
+  ["down", "向下"],
+  ["each", "每个"],
+  ["find", "找到"],
+  ["first", "第一"],
+  ["for", "为了"],
+  ["from", "从"],
+  ["get", "得到"],
+  ["go", "去"],
+  ["had", "有"],
+  ["has", "有"],
+  ["have", "有"],
+  ["he", "他"],
+  ["her", "她"],
+  ["him", "他"],
+  ["his", "他的"],
+  ["how", "如何"],
+  ["I", "我"],
+  ["if", "如果"],
+  ["in", "在...里面"],
+  ["into", "进入"],
+  ["is", "是"],
+  ["it", "它"],
+  ["its", "它的"],
+  ["like", "喜欢"],
+  ["long", "长的"],
+  ["look", "看"],
+  ["made", "制作"],
+  ["make", "制作"],
+  ["many", "许多"],
+  ["may", "也许"],
+  ["more", "更多"],
+  ["my", "我的"],
+  ["no", "不"],
+  ["not", "不"],
+  ["now", "现在"],
+  ["number", "数字"],
+  ["of", "的"],
+  ["on", "在...上面"],
+  ["one", "一"],
+  ["or", "或者"],
+  ["other", "其他"],
+  ["out", "出去"],
+  ["part", "部分"],
+  ["people", "人们"],
+  ["said", "说"],
+  ["see", "看"],
+  ["she", "她"],
+  ["so", "所以"],
+  ["some", "一些"],
+  ["than", "比"],
+  ["that", "那个"],
+  ["the", "这个"],
+  ["their", "他们的"],
+  ["them", "他们"],
+  ["then", "然后"],
+  ["there", "那里"],
+  ["these", "这些"],
+  ["they", "他们"],
+  ["this", "这个"],
+  ["time", "时间"],
+  ["to", "到"],
+  ["two", "二"],
+  ["up", "向上"],
+  ["use", "使用"],
+  ["was", "是"],
+  ["water", "水"],
+  ["way", "方式"],
+  ["we", "我们"],
+  ["were", "是"],
+  ["what", "什么"],
+  ["when", "当...时"],
+  ["which", "哪个"],
+  ["who", "谁"],
+  ["will", "将要"],
+  ["with", "和"],
+  ["words", "单词"],
+  ["would", "会"],
+  ["write", "写"],
+  ["you", "你"],
+  ["your", "你的"],
+  ["after", "之后"],
+  ["again", "再次"],
+  ["air", "空气"],
+  ["also", "也"],
+  ["America", "美国"],
+  ["animal", "动物"],
+  ["another", "另一个"],
+  ["answer", "回答"],
+  ["any", "任何"],
+  ["around", "周围"],
+  ["ask", "问"],
+  ["away", "离开"],
+  ["back", "后面"],
+  ["because", "因为"],
+  ["before", "之前"],
+  ["big", "大"],
+  ["boy", "男孩"],
+  ["came", "来"],
+  ["change", "改变"],
+  ["different", "不同的"],
+  ["does", "做"],
+  ["end", "结束"],
+  ["even", "甚至"],
+  ["follow", "跟随"],
+  ["form", "形式"],
+  ["found", "找到"],
+  ["give", "给"],
+  ["good", "好"],
+  ["great", "伟大"],
+  ["hand", "手"],
+  ["help", "帮助"],
+  ["here", "这里"],
+  ["home", "家"],
+  ["house", "房子"],
+  ["just", "只是"],
+  ["kind", "种类"],
+  ["know", "知道"],
+  ["land", "土地"],
+  ["large", "大"],
+  ["learn", "学习"],
+  ["letter", "字母"],
+  ["line", "线"],
+  ["little", "小"],
+  ["live", "活"],
+  ["man", "人"],
+  ["me", "我"],
+  ["means", "意思"],
+  ["men", "男人"],
+  ["most", "最多"],
+  ["mother", "母亲"],
+  ["move", "移动"],
+  ["much", "很多"],
+  ["must", "必须"],
+  ["name", "名字"],
+  ["need", "需要"],
+  ["new", "新"],
+  ["off", "离开"],
+  ["old", "老"],
+  ["only", "只"],
+  ["our", "我们的"],
+  ["over", "超过"],
+  ["page", "页面"],
+  ["picture", "图片"],
+  ["place", "地方"],
+  ["play", "玩"],
+  ["point", "点"],
+  ["put", "放"],
+  ["read", "读"],
+  ["right", "正确"],
+  ["same", "相同"],
+  ["say", "说"],
+  ["sentence", "句子"],
+  ["set", "设置"],
+  ["should", "应该"],
+  ["show", "展示"],
+  ["small", "小"],
+  ["sound", "声音"],
+  ["spell", "拼写"],
+  ["still", "仍然"],
+  ["study", "学习"],
+  ["such", "这样"],
+  ["take", "拿"],
+  ["tell", "告诉"],
+  ["things", "事情"],
+  ["think", "思考"],
+  ["three", "三"],
+  ["through", "通过"],
+  ["too", "也"],
+  ["try", "尝试"],
+  ["turn", "转弯"],
+  ["us", "我们"],
+  ["very", "非常"],
+  ["want", "想要"],
+  ["well", "好"],
+  ["went", "去了"],
+  ["where", "哪里"],
+  ["why", "为什么"],
+  ["work", "工作"],
+  ["world", "世界"],
+  ["years", "年"],
+  ["above", "上方"],
+  ["add", "添加"],
+  ["almost", "几乎"],
+  ["along", "沿着"],
+  ["always", "总是"],
+  ["began", "开始"],
+  ["begin", "开始"],
+  ["being", "正在"],
+  ["below", "下方"],
+  ["between", "之间"],
+  ["book", "书"],
+  ["both", "两者"],
+  ["car", "汽车"],
+  ["carry", "携带"],
+  ["children", "儿童"],
+  ["city", "城市"],
+  ["close", "关闭"],
+  ["country", "国家"],
+  ["cut", "剪"],
+  ["don't", "不要"],
+  ["earth", "地球"],
+  ["eat", "吃"],
+  ["enough", "足够"],
+  ["every", "每个"],
+  ["example", "例子"],
+  ["eyes", "眼睛"],
+  ["face", "脸"],
+  ["family", "家庭"],
+  ["far", "远"],
+  ["father", "父亲"],
+  ["feet", "脚"],
+  ["few", "少数"],
+  ["food", "食物"],
+  ["four", "四"],
+  ["girl", "女孩"],
+  ["got", "得到"],
+  ["group", "团体"],
+  ["grow", "成长"],
+  ["hard", "难"],
+  ["head", "头"],
+  ["hear", "听"],
+  ["high", "高"],
+  ["idea", "主意"],
+  ["important", "重要"],
+  ["Indian", "印度的"],
+  ["it's", "它是"],
+  ["keep", "保持"],
+  ["last", "最后"],
+  ["late", "晚"],
+  ["leave", "离开"],
+  ["left", "左边"],
+  ["let", "让"],
+  ["life", "生命"],
+  ["light", "光"],
+  ["list", "列表"],
+  ["might", "可能"],
+  ["mile", "英里"],
+  ["miss", "想念"],
+  ["mountains", "山脉"],
+  ["near", "近"],
+  ["never", "从不"],
+  ["next", "下一个"],
+  ["night", "夜晚"],
+  ["often", "经常"],
+  ["once", "一次"],
+  ["open", "打开"],
+  ["own", "自己的"],
+  ["paper", "纸"],
+  ["plant", "植物"],
+  ["real", "真实"],
+  ["river", "河流"],
+  ["run", "跑"],
+  ["saw", "看见"],
+  ["school", "学校"],
+  ["sea", "海"],
+  ["second", "秒"],
+  ["seem", "似乎"],
+  ["side", "边"],
+  ["something", "某物"],
+  ["sometimes", "有时"],
+  ["song", "歌曲"],
+  ["soon", "很快"],
+  ["start", "开始"],
+  ["state", "州"],
+  ["stop", "停止"],
+  ["story", "故事"],
+  ["talk", "谈话"],
+  ["those", "那些"],
+  ["thought", "想法"],
+  ["together", "一起"],
+  ["took", "拿"],
+  ["tree", "树"],
+  ["under", "在...下面"],
+  ["until", "直到"],
+  ["walk", "走路"],
+  ["watch", "看"],
+  ["while", "当...时"],
+  ["white", "白色"],
+  ["without", "没有"],
+  ["young", "年轻"],
+  ["across", "穿过"],
+  ["against", "对抗"],
+  ["area", "区域"],
+  ["become", "成为"],
+  ["best", "最好"],
+  ["better", "更好"],
+  ["birds", "鸟类"],
+  ["black", "黑色"],
+  ["body", "身体"],
+  ["certain", "一定"],
+  ["cold", "冷"],
+  ["color", "颜色"],
+  ["complete", "完成"],
+  ["covered", "覆盖"],
+  ["cried", "哭了"],
+  ["didn't", "没有"],
+  ["dog", "狗"],
+  ["door", "门"],
+  ["draw", "画"],
+  ["during", "期间"],
+  ["early", "早"],
+  ["easy", "容易"],
+  ["ever", "曾经"],
+  ["fall", "秋天"],
+  ["farm", "农场"],
+  ["fast", "快"],
+  ["field", "田野"],
+  ["figure", "数字"],
+  ["fire", "火"],
+  ["fish", "鱼"],
+  ["five", "五"],
+  ["friends", "朋友"],
+  ["ground", "地面"],
+  ["happened", "发生"],
+  ["heard", "听到"],
+  ["himself", "他自己"],
+  ["hold", "拿着"],
+  ["horse", "马"],
+  ["hours", "小时"],
+  ["however", "然而"],
+  ["hundred", "一百"],
+  ["I'll", "我将"],
+  ["king", "国王"],
+  ["knew", "知道"],
+  ["listen", "听"],
+  ["low", "低"],
+  ["map", "地图"],
+  ["mark", "标记"],
+  ["measure", "测量"],
+  ["money", "钱"],
+  ["morning", "早上"],
+  ["music", "音乐"],
+  ["north", "北"],
+  ["notice", "注意"],
+  ["numerall", "数字的"],
+  ["order", "顺序"],
+  ["passed", "通过"],
+  ["pattern", "图案"],
+  ["piece", "一块"],
+  ["plan", "计划"],
+  ["problem", "问题"],
+  ["products", "产品"],
+  ["pulled", "拉"],
+  ["questions", "问题"],
+  ["reached", "到达"],
+  ["red", "红色"],
+  ["remember", "记住"],
+  ["rock", "岩石"],
+  ["room", "房间"],
+  ["seen", "看见"],
+  ["several", "几个"],
+  ["ship", "船"],
+  ["short", "短"],
+  ["since", "自从"],
+  ["sing", "唱歌"],
+  ["slowly", "慢慢地"],
+  ["south", "南"],
+  ["space", "空间"],
+  ["stand", "站"],
+  ["step", "步骤"],
+  ["sun", "太阳"],
+  ["sure", "确定"],
+  ["table", "桌子"],
+  ["today", "今天"],
+  ["told", "告诉"],
+  ["top", "顶部"],
+  ["toward", "向"],
+  ["town", "城镇"],
+  ["travel", "旅行"],
+  ["true", "真实"],
+  ["unit", "单位"],
+  ["upon", "在...上面"],
+  ["usually", "通常"],
+  ["voice", "声音"],
+  ["vowel", "元音"],
+  ["war", "战争"],
+  ["waves", "波浪"],
+  ["whole", "整个"],
+  ["wind", "风"],
+  ["wood", "木头"],
+  ["able", "能够"],
+  ["ago", "以前"],
+  ["among", "在...之间"],
+  ["ball", "球"],
+  ["base", "基地"],
+  ["became", "成为"],
+  ["behind", "后面"],
+  ["boat", "船"],
+  ["box", "盒子"],
+  ["bread", "面包"],
+  ["bring", "带来"],
+  ["brought", "带来"],
+  ["building", "建筑物"],
+  ["built", "建造"],
+  ["cannot", "不能"],
+  ["carefully", "小心地"],
+  ["check", "检查"],
+  ["circle", "圆形"],
+  ["class", "班级"],
+  ["clear", "清楚"],
+  ["common", "常见"],
+  ["contain", "包含"],
+  ["correct", "正确"],
+  ["course", "课程"],
+  ["dark", "黑暗"],
+  ["decided", "决定"],
+  ["deep", "深"],
+  ["done", "完成"],
+  ["dry", "干"],
+  ["English", "英语"],
+  ["equation", "方程"],
+  ["explain", "解释"],
+  ["fact", "事实"],
+  ["feel", "感觉"],
+  ["filled", "充满"],
+  ["finally", "最后"],
+  ["fine", "好"],
+  ["fly", "飞"],
+  ["force", "力量"],
+  ["front", "前面"],
+  ["full", "满"],
+  ["game", "游戏"],
+  ["gave", "给"],
+  ["government", "政府"],
+  ["green", "绿色"],
+  ["half", "一半"],
+  ["heat", "热量"],
+  ["heavy", "重"],
+  ["hot", "热"],
+  ["inches", "英寸"],
+  ["include", "包括"],
+  ["inside", "里面"],
+  ["island", "岛屿"],
+  ["known", "知道"],
+  ["language", "语言"],
+  ["less", "更少"],
+  ["machine", "机器"],
+  ["material", "材料"],
+  ["minutes", "分钟"],
+  ["note", "笔记"],
+  ["nothing", "没有"],
+  ["noun", "名词"],
+  ["object", "物体"],
+  ["ocean", "海洋"],
+  ["oh", "哦"],
+  ["pair", "一对"],
+  ["person", "人"],
+  ["plane", "飞机"],
+  ["power", "力量"],
+  ["produce", "生产"],
+  ["quickly", "快速地"],
+  ["ran", "跑"],
+  ["rest", "休息"],
+  ["road", "路"],
+  ["round", "圆形"],
+  ["rule", "规则"],
+  ["scientists", "科学家"],
+  ["shape", "形状"],
+  ["shown", "显示"],
+  ["six", "六"],
+  ["size", "大小"],
+  ["special", "特殊"],
+  ["stars", "星星"],
+  ["stay", "停留"],
+  ["stood", "站"],
+  ["street", "街道"],
+  ["strong", "强大"],
+  ["surface", "表面"],
+  ["system", "系统"],
+  ["ten", "十"],
+  ["though", "虽然"],
+  ["thousands", "成千上万"],
+  ["understand", "理解"],
+  ["verb", "动词"],
+  ["wait", "等待"],
+  ["warm", "温暖"],
+  ["week", "周"],
+  ["wheels", "轮子"],
+  ["yes", "是"],
+  ["yet", "仍然"],
+  ["anything", "任何事"],
+  ["arms", "手臂"],
+  ["beautiful", "美丽"],
+  ["believe", "相信"],
+  ["beside", "旁边"],
+  ["bill", "账单"],
+  ["blue", "蓝色"],
+  ["brother", "兄弟"],
+  ["can't", "不能"],
+  ["cause", "原因"],
+  ["cells", "细胞"],
+  ["center", "中心"],
+  ["clothes", "衣服"],
+  ["dance", "跳舞"],
+  ["describe", "描述"],
+  ["developed", "发展"],
+  ["difference", "差异"],
+  ["direction", "方向"],
+  ["discovered", "发现"],
+  ["distance", "距离"],
+  ["divided", "划分"],
+  ["drive", "驾驶"],
+  ["drop", "下降"],
+  ["edge", "边缘"],
+  ["eggs", "鸡蛋"],
+  ["energy", "能量"],
+  ["Europe", "欧洲"],
+  ["exercise", "锻炼"],
+  ["farmers", "农民"],
+  ["felt", "感觉"],
+  ["finished", "完成"],
+  ["flowers", "花朵"],
+  ["forest", "森林"],
+  ["general", "一般"],
+  ["gone", "离开"],
+  ["grass", "草"],
+  ["happy", "快乐"],
+  ["heart", "心"],
+  ["held", "举行"],
+  ["instruments", "乐器"],
+  ["interest", "兴趣"],
+  ["job", "工作"],
+  ["kept", "保持"],
+  ["lay", "放置"],
+  ["legs", "腿"],
+  ["length", "长度"],
+  ["love", "爱"],
+  ["main", "主要"],
+  ["matter", "物质"],
+  ["meet", "见面"],
+  ["members", "成员"],
+  ["million", "百万"],
+  ["mind", "思想"],
+  ["months", "月"],
+  ["moon", "月亮"],
+  ["paint", "绘画"],
+  ["paragraph", "段落"],
+  ["past", "过去"],
+  ["perhaps", "也许"],
+  ["picked", "选择"],
+  ["present", "现在"],
+  ["probably", "可能"],
+  ["race", "比赛"],
+  ["rain", "雨"],
+  ["raised", "提升"],
+  ["ready", "准备好"],
+  ["reason", "原因"],
+  ["record", "记录"],
+  ["region", "地区"],
+  ["represent", "代表"],
+  ["return", "返回"],
+  ["root", "根"],
+  ["sat", "坐"],
+  ["shall", "将"],
+  ["sign", "符号"],
+  ["simple", "简单"],
+  ["site", "地点"],
+  ["sky", "天空"],
+  ["soft", "柔软"],
+  ["square", "正方形"],
+  ["store", "商店"],
+  ["subject", "主题"],
+  ["suddenly", "突然"],
+  ["sum", "总和"],
+  ["summer", "夏天"],
+  ["syllables", "音节"],
+  ["teacher", "老师"],
+  ["test", "测验"],
+  ["third", "第三"],
+  ["train", "火车"],
+  ["wall", "墙"],
+  ["weather", "天气"],
+  ["west", "西方"],
+  ["whether", "是否"],
+  ["wide", "宽"],
+  ["wild", "野生"],
+  ["window", "窗户"],
+  ["winter", "冬天"],
+  ["wish", "愿望"],
+  ["written", "书写"],
+  ["act", "行为"],
+  ["Africa", "非洲"],
+  ["age", "年龄"],
+  ["already", "已经"],
+  ["although", "虽然"],
+  ["amount", "数量"],
+  ["angle", "角度"],
+  ["appear", "出现"],
+  ["baby", "婴儿"],
+  ["bear", "熊"],
+  ["beat", "打败"],
+  ["bed", "床"],
+  ["bottom", "底部"],
+  ["bright", "明亮"],
+  ["broken", "破碎"],
+  ["build", "建造"],
+  ["buy", "购买"],
+  ["care", "关心"],
+  ["case", "案例"],
+  ["cat", "猫"],
+  ["century", "世纪"],
+  ["consonant", "辅音"],
+  ["copy", "复制"],
+  ["couldn't", "不会"],
+  ["count", "计数"],
+  ["cross", "交叉"],
+  ["dictionary", "词典"],
+  ["died", "死亡"],
+  ["dress", "连衣裙"],
+  ["either", "或者"],
+  ["everyone", "每个人"],
+  ["everything", "一切"],
+  ["exactly", "准确地"],
+  ["factors", "因素"],
+  ["fight", "打架"],
+  ["fingers", "手指"],
+  ["floor", "地板"],
+  ["fraction", "分数"],
+  ["free", "自由"],
+  ["French", "法语"],
+  ["gold", "黄金"],
+  ["hair", "头发"],
+  ["hill", "山丘"],
+  ["hole", "洞"],
+  ["hope", "希望"],
+  ["ice", "冰"],
+  ["instead", "代替"],
+  ["iron", "铁"],
+  ["jumped", "跳"],
+  ["killed", "杀死"],
+  ["lake", "湖"],
+  ["laughed", "笑"],
+  ["lead", "领导"],
+  ["let's", "让我们"],
+  ["lot", "很多"],
+  ["melody", "旋律"],
+  ["metal", "金属"],
+  ["method", "方法"],
+  ["middle", "中间"],
+  ["milk", "牛奶"],
+  ["moment", "时刻"],
+  ["nation", "国家"],
+  ["natural", "自然"],
+  ["outside", "外面"],
+  ["per", "每"],
+  ["phrase", "短语"],
+  ["poor", "贫穷"],
+  ["possible", "可能"],
+  ["pounds", "磅"],
+  ["pushed", "推"],
+  ["quiet", "安静"],
+  ["quite", "相当"],
+  ["remain", "保持"],
+  ["result", "结果"],
+  ["ride", "骑"],
+  ["rolled", "滚动"],
+  ["sail", "航行"],
+  ["scale", "规模"],
+  ["section", "部分"],
+  ["sleep", "睡觉"],
+  ["smiled", "微笑"],
+  ["snow", "雪"],
+  ["soil", "土壤"],
+  ["solve", "解决"],
+  ["someone", "某人"],
+  ["son", "儿子"],
+  ["speak", "说"],
+  ["speed", "速度"],
+  ["spring", "春天"],
+  ["stone", "石头"],
+  ["surprise", "惊喜"],
+  ["tall", "高"],
+  ["temperature", "温度"],
+  ["themselves", "他们自己"],
+  ["tiny", "微小"],
+  ["trip", "旅行"],
+  ["type", "类型"],
+  ["village", "村庄"],
+  ["within", "在...之内"],
+  ["wonder", "奇迹"],
+  ["alone", "独自"],
+  ["art", "艺术"],
+  ["bad", "坏"],
+  ["bank", "银行"],
+  ["bit", "一点"],
+  ["break", "打破"],
+  ["brown", "棕色"],
+  ["burning", "燃烧"],
+  ["business", "商业"],
+  ["captain", "船长"],
+  ["catch", "抓住"],
+  ["caught", "抓住"],
+  ["cents", "美分"],
+  ["child", "孩子"],
+  ["choose", "选择"],
+  ["clean", "干净"],
+  ["climbed", "爬"],
+  ["cloud", "云"],
+  ["coast", "海岸"],
+  ["continued", "继续"],
+  ["control", "控制"],
+  ["cool", "凉爽"],
+  ["cost", "成本"],
+  ["decimal", "小数"],
+  ["desert", "沙漠"],
+  ["design", "设计"],
+  ["direct", "直接"],
+  ["drawing", "绘画"],
+  ["ears", "耳朵"],
+  ["east", "东"],
+  ["else", "其他"],
+  ["engine", "发动机"],
+  ["England", "英格兰"],
+  ["equal", "相等"],
+  ["experiment", "实验"],
+  ["express", "表达"],
+  ["feeling", "感觉"],
+  ["fell", "掉落"],
+  ["flow", "流动"],
+  ["foot", "脚"],
+  ["garden", "花园"],
+  ["gas", "气体"],
+  ["glass", "玻璃"],
+  ["God", "上帝"],
+  ["grew", "生长"],
+  ["history", "历史"],
+  ["human", "人类"],
+  ["hunting", "打猎"],
+  ["increase", "增加"],
+  ["information", "信息"],
+  ["itself", "它自己"],
+  ["joined", "加入"],
+  ["key", "钥匙"],
+  ["lady", "女士"],
+  ["law", "法律"],
+  ["least", "最少"],
+  ["lost", "迷失"],
+  ["maybe", "也许"],
+  ["mouth", "嘴"],
+  ["party", "聚会"],
+  ["pay", "支付"],
+  ["period", "时期"],
+  ["plains", "平原"],
+  ["please", "请"],
+  ["practice", "练习"],
+  ["president", "总统"],
+  ["received", "收到"],
+  ["report", "报告"],
+  ["ring", "戒指"],
+  ["rise", "上升"],
+  ["row", "行"],
+  ["save", "保存"],
+  ["seeds", "种子"],
+  ["sent", "发送"],
+  ["separate", "分离"],
+  ["serve", "服务"],
+  ["shouted", "喊叫"],
+  ["single", "单个"],
+  ["skin", "皮肤"],
+  ["statement", "声明"],
+  ["stick", "棍子"],
+  ["straight", "直"],
+  ["strange", "奇怪"],
+  ["students", "学生"],
+  ["suppose", "假设"],
+  ["symbols", "符号"],
+  ["team", "团队"],
+  ["touch", "触摸"],
+  ["trouble", "麻烦"],
+  ["uncle", "叔叔"],
+  ["valley", "山谷"],
+  ["visit", "访问"],
+  ["wear", "穿"],
+  ["whose", "谁的"],
+  ["wire", "电线"],
+  ["woman", "女人"],
+  ["wrote", "写"],
+  ["yard", "院子"],
+  ["you're", "你是"],
+  ["yourself", "你自己"],
+  ["addition", "加法"],
+  ["army", "军队"],
+  ["bell", "铃铛"],
+  ["belong", "属于"],
+  ["block", "块"],
+  ["blood", "血液"],
+  ["blow", "吹"],
+  ["board", "板"],
+  ["bones", "骨头"],
+  ["branches", "树枝"],
+  ["cattle", "牛"],
+  ["chief", "首领"],
+  ["compare", "比较"],
+  ["compound", "复合"],
+  ["consider", "考虑"],
+  ["cook", "烹饪"],
+  ["corner", "角落"],
+  ["crops", "庄稼"],
+  ["crowd", "人群"],
+  ["current", "当前"],
+  ["doctor", "医生"],
+  ["dollars", "美元"],
+  ["eight", "八"],
+  ["electric", "电动的"],
+  ["elements", "元素"],
+  ["enjoy", "享受"],
+  ["entered", "进入"],
+  ["except", "除了"],
+  ["exciting", "激动人心"],
+  ["expect", "期待"],
+  ["famous", "著名"],
+  ["fit", "适合"],
+  ["flat", "平坦"],
+  ["fruit", "水果"],
+  ["fun", "乐趣"],
+  ["guess", "猜"],
+  ["hat", "帽子"],
+  ["hit", "打"],
+  ["indicate", "指出"],
+  ["industry", "工业"],
+  ["insects", "昆虫"],
+  ["interesting", "有趣"],
+  ["Japanese", "日本人"],
+  ["lie", "躺"],
+  ["lifted", "举起"],
+  ["loud", "大声"],
+  ["major", "主要"],
+  ["mall", "购物中心"],
+  ["meat", "肉"],
+  ["mine", "我的"],
+  ["modern", "现代"],
+  ["movement", "运动"],
+  ["necessary", "必要"],
+  ["observe", "观察"],
+  ["park", "公园"],
+  ["particular", "特定的"],
+  ["planets", "行星"],
+  ["poem", "诗"],
+  ["pole", "杆"],
+  ["position", "位置"],
+  ["process", "过程"],
+  ["property", "财产"],
+  ["provide", "提供"],
+  ["rather", "宁愿"],
+  ["rhythm", "韵律"],
+  ["rich", "富有"],
+  ["safe", "安全"],
+  ["sand", "沙子"],
+  ["science", "科学"],
+  ["sell", "卖"],
+  ["send", "发送"],
+  ["sense", "感觉"],
+  ["seven", "七"],
+  ["sharp", "锋利"],
+  ["shoulder", "肩膀"],
+  ["sight", "视力"],
+  ["silent", "沉默"],
+  ["soldiers", "士兵"],
+  ["spot", "地点"],
+  ["spread", "传播"],
+  ["stream", "溪流"],
+  ["string", "绳子"],
+  ["suggested", "建议"],
+  ["supply", "供应"],
+  ["swim", "游泳"],
+  ["terms", "条款"],
+  ["thick", "厚"],
+  ["thin", "薄"],
+  ["thus", "因此"],
+  ["tied", "系"],
+  ["tone", "音调"],
+  ["trade", "贸易"],
+  ["tube", "管"],
+  ["value", "价值"],
+  ["wash", "洗"],
+  ["wasn't", "不是"],
+  ["weight", "重量"],
+  ["wife", "妻子"],
+  ["wings", "翅膀"],
+  ["won't", "不会"],
+  ["action", "行动"],
+  ["actually", "实际上"],
+  ["adjective", "形容词"],
+  ["afraid", "害怕"],
+  ["agreed", "同意"],
+  ["ahead", "向前"],
+  ["allow", "允许"],
+  ["apple", "苹果"],
+  ["arrived", "到达"],
+  ["born", "出生"],
+  ["bought", "购买"],
+  ["British", "英国的"],
+  ["capital", "首都"],
+  ["chance", "机会"],
+  ["chart", "图表"],
+  ["church", "教堂"],
+  ["column", "列"],
+  ["company", "公司"],
+  ["conditions", "条件"],
+  ["corn", "玉米"],
+  ["cotton", "棉花"],
+  ["cows", "奶牛"],
+  ["create", "创造"],
+  ["dead", "死亡"],
+  ["deal", "交易"],
+  ["death", "死亡"],
+  ["details", "细节"],
+  ["determine", "决定"],
+  ["difficult", "困难"],
+  ["division", "除法"],
+  ["doesn't", "不"],
+  ["effect", "效果"],
+  ["entire", "整个"],
+  ["especially", "尤其"],
+  ["evening", "傍晚"],
+  ["experience", "经验"],
+  ["factories", "工厂"],
+  ["fair", "公平"],
+  ["fear", "恐惧"],
+  ["fig", "无花果"],
+  ["forward", "向前"],
+  ["France", "法国"],
+  ["fresh", "新鲜"],
+  ["Greek", "希腊的"],
+  ["gun", "枪"],
+  ["hoe", "锄头"],
+  ["huge", "巨大"],
+  ["isn't", "不是"],
+  ["led", "领导"],
+  ["level", "水平"],
+  ["located", "位于"],
+  ["march", "三月"],
+  ["match", "匹配"],
+  ["molecules", "分子"],
+  ["northern", "北方的"],
+  ["nose", "鼻子"],
+  ["office", "办公室"],
+  ["opposite", "相反"],
+  ["oxygen", "氧气"],
+  ["plural", "复数"],
+  ["prepared", "准备"],
+  ["pretty", "漂亮"],
+  ["printed", "打印"],
+  ["radio", "收音机"],
+  ["repeated", "重复"],
+  ["rope", "绳子"],
+  ["rose", "玫瑰"],
+  ["score", "分数"],
+  ["seat", "座位"],
+  ["settled", "安顿"],
+  ["shoes", "鞋子"],
+  ["shop", "商店"],
+  ["similar", "相似"],
+  ["sir", "先生"],
+  ["sister", "姐妹"],
+  ["smell", "闻"],
+  ["solution", "解决方案"],
+  ["southern", "南方的"],
+  ["steel", "钢铁"],
+  ["stretched", "伸展"],
+  ["substances", "物质"],
+  ["suffix", "后缀"],
+  ["sugar", "糖"],
+  ["tools", "工具"],
+  ["total", "总计"],
+  ["track", "轨道"],
+  ["triangle", "三角形"],
+  ["truck", "卡车"],
+  ["underline", "下划线"],
+  ["various", "各种各样"],
+  ["view", "视图"],
+  ["Washington", "华盛顿"],
+  ["we'll", "我们将"],
+  ["western", "西方的"],
+  ["win", "赢"],
+  ["women", "女性"],
+  ["workers", "工人"],
+  ["wouldn't", "不会"],
+  ["wrong", "错误"],
+  ["yellow", "黄色"]
 ]
